@@ -11,7 +11,7 @@ Our project is a delivery drone that can be used to transfer medical items or ot
 
 Open the [editable FreeCAD project](Design%20Review/Drone%20assembly.FCStd) to inspect individual components and edit the camera shoe and PCB rails. The original camera head uses the strap adapter. The electronics and propeller blades are clearance models.
 
-[Blender source](Design%20Review/Drone%20assembly.blend) · [Assembly STEP archive](Design%20Review/Drone%20assembly.step.zip) · [Electronics view](Design%20Review/Electronics%20placement.png) · [Mounts and fit notes](Design%20Review/Design%20review.md) · [Bill of materials](Design%20Review/Project%20BOM.csv)
+[Blender source](Design%20Review/Drone%20assembly.blend) · [Assembly STEP archive](Design%20Review/Drone%20assembly.step.zip) · [Electronics view](Design%20Review/Electronics%20placement.png) · [Bill of materials](Design%20Review/Project%20BOM.csv)
 
 Here is our PCB
 
