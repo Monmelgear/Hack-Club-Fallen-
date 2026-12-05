@@ -1,0 +1,15 @@
+Section,Item,Quantity,Estimated line cost USD,Source or distributor search
+PCB,C1 100n,1,$1 budget allowance,https://www.digikey.com/en/products/detail/murata-electronics/GRM21BR71H104KA01L/586718
+PCB,C2 EEUFR1A471,1,$1 budget allowance,https://industrial.panasonic.com/ww/products/pt/aluminum-cap-lead/models/EEUFR1A471
+PCB,D1 SS14,1,$1 budget allowance,https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/SS14-E3-61T/1091668
+PCB,J5 B3B-XH-A,1,$1 budget allowance,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B3B-XH-A/1651046
+PCB,J7 Samtec TSW-103-07-G-S,1,$1 budget allowance,https://www.digikey.com/en/products/detail/samtec-inc/TSW-103-07-G-S/1101324
+PCB,J8 B2B-XH-A,1,$1 budget allowance,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2B-XH-A/1651045
+PCB,J9 B3B-XH-A,1,$1 budget allowance,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B3B-XH-A/1651046
+PCB,"Q1 MMBT3904,215",1,$1 budget allowance,https://www.digikey.com/en/products/detail/nexperia-usa-inc/MMBT3904-215/1156599
+PCB,R5 100k,1,$0.20 budget allowance,https://www.digikey.com/en/products/detail/yageo/RC0805FR-07100KL/730491
+PCB,R10 2.2k,1,$0.20 budget allowance,https://www.digikey.com/en/products/detail/yageo/RC0805FR-072K2L/727676
+PCB,R11 10k,1,$0.20 budget allowance,https://www.digikey.com/en/products/detail/yageo/RC0805FR-0710KL/730482
+PCB,R12 100k,1,$0.20 budget allowance,https://www.digikey.com/en/products/detail/yageo/RC0805FR-07100KL/730491
+PCB,R13 100k,1,$0.20 budget allowance,https://www.digikey.com/en/products/detail/yageo/RC0805FR-07100KL/730491
+PCB,U1 SN74AHCT1G125DBVR,1,$1 budget allowance,https://www.ti.com/product/SN74AHCT1G125/part-details/SN74AHCT1G125DBVR
